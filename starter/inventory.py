@@ -10,9 +10,17 @@ Run it from your repo's top folder (not from inside this folder):
 Before your final push you'll rename this folder to analysis/.
 """
 import json
+import csv 
+from dataclasses import dataclass
 
 
+
+
+@dataclass
 class YourInventoryItem:
+
+    name: str
+    
     """
     TODO: rename this class to something that fits your scenario, and
     write a real docstring. What does one of these represent? At minimum
