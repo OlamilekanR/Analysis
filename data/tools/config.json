@@ -1,0 +1,19 @@
+{
+  "appName": "Diego's Restaurant",
+  "debug": false,
+  "prep_start": "16:30",
+  "rush_start": "17:00",
+  "rush_end": "21:00",
+  "last_warning": "16:30",
+  "max_stock": 100,
+  "warn_at": 50,
+  "restock_at": 25,
+  "restock_wait_hours": 24,
+  "orders_per_hour": 3,
+  "total_tables": 10,
+  "sit_limit_minutes": 120,
+  "no_show_minutes": 30,
+  "can_edit": true,
+  "review": true,
+  "shopper": "anyone but Diego"
+}
