@@ -2,14 +2,21 @@
 
 **Replace this README before submitting your final project with:**
 
-- **Title and one-line summary:** what you built and for whom.
+- **Diego's Restaurant:** what you built and for whom.
+- Built an inventory tracker specifically to catch Edgecases while scan through a document/dataset for a restaurant to use during a dinner rush.
 - **Business scenario:** your stakeholder, their problem, and why it
   matters.
+  Diego,
+  Diego has been struggling in being getting caught up during dinner rush and needs a system to check inventory before the rush and make sure he is set beforehand.
 - **What it does:** what your script does with the transaction file.
+- It makes Each instance an object by scanning each line and labeling things hardcoded or trip the try except code as error lines and dumping them and the lines they were found.
 - **Findings:** what your real run showed, such as how many lines were
   skipped and why, and which items are low on stock.
+  all-purpose flour, shrimp, unsalted butter.
 - **Key decisions:** your class attributes and why, your main assumption,
   and your search approach with its Big-O.
+  I used these because, My main assumption were that some items were going to be used or removed more than others at the moment.
+  I used a Object instance rather than a dict due to it being able to spilt each field and have each part as it's own instance attribute.
 - **How to run it:** the exact command.
 - **Reflection:** 2-3 bullets on what you learned and what you'd improve,
   linking to `analysis/REFLECTION.md`.
