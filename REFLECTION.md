@@ -17,13 +17,20 @@
 > would you check it?
 
 1. Assumption 1
-   - **Question:** _TODO_
-   - **Assumption:** _TODO_
-   - **Risk:** _TODO_
+   - **Question:**
+   - What counts as too low?
+   - **Assumption:** Set "too low" at one fixed number first.
+   - **Risk:**
+   -  Stock can fall to that number just because orders suddenly spike, and the app fires a restock — so it over-restocks when the kitchen doesn't actually need more. Thresholds are the alternative: warn at half, restock message at a quarter, plus 24 hours.
+
 2. Assumption 2
-   - **Question:** _TODO_
-   - **Assumption:** _TODO_
-   - **Risk:** _TODO_
+   - **Question:** 
+   Are they removing some items because they're using them more?
+   - **Assumption:**
+   - They are taking items out and not using them; discarding them.
+   - **Risk:**
+   - If the app assumes every remove means the item was used, it reads discards as demand and orders more, when the right move is ordering less.
+
 
 ## The 3+ edge cases you found and handled
 
@@ -33,10 +40,9 @@
 > `data/SOURCE.md` for the full list of edge-case types. You need at
 > least 3 different types.
 
-1. _TODO_
-2. _TODO_
-3. _TODO_
-
+1. Empty line — line 39 (also line 57): a blank line with nothing on it. Caught to the problems file, skipped, nothing counted.
+2. ADDD instead of ADD — line 353: ADDD,Unsalted Butter,5,Dairy. Unknown command, not a real add. Caught to the problems file, nothing added.
+3. Fake item — line 304: REMOVE,Another Fake Item,1. An item that was never added and doesn't exist. Caught to the problems file, kept out of totals.
 ## Function scope
 
 > **Instructions (delete before your final push):** in your own words,
@@ -44,10 +50,10 @@
 > variable with the same name somewhere else in the script? What would
 > break if every variable were visible everywhere?
 
-_TODO_
+
 
 ## Search complexity: linear scan vs. dict lookup
-
+linear scan to be more careful.
 > **Instructions (delete before your final push):** which data structure
 > holds your items (a list, a dict keyed by name, or something else)? How
 > does `find_item` look an item up by name? Label your `find_item`'s time
