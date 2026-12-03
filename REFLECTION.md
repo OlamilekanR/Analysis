@@ -53,7 +53,7 @@
 
 
 ## Search complexity: linear scan vs. dict lookup
-linear scan to be more careful.
+dict lookup 
 > **Instructions (delete before your final push):** which data structure
 > holds your items (a list, a dict keyed by name, or something else)? How
 > does `find_item` look an item up by name? Label your `find_item`'s time
